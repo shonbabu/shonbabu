@@ -1,6 +1,6 @@
 <!-- ═══════════ HEADER (self-hosted animated SVG, no external service) ═══════════ -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Shon Babu - AI, Embedded, Security Engineer and Researcher" width="100%" />
+  <img src="./header.svg" alt="Shon Babu - AI, Embedded, Security Engineer and Researcher" width="100%" />
 </p>
 
 <p align="center">
