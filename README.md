@@ -49,7 +49,7 @@ I work at the intersection of **Artificial Intelligence**, **Embedded Systems** 
 ## 🛡️ Security Research
 
 <p align="center">
-  <img src="./assets/stats.svg" alt="Security research highlights" width="100%" />
+  <img src="./stats.svg" alt="Security research highlights" width="100%" />
 </p>
 
 > *Finding the bug is half the job. Getting it fixed, assigned and published is the other half.*
