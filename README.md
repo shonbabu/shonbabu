@@ -39,8 +39,8 @@ I work at the intersection of **Artificial Intelligence**, **Embedded Systems** 
 | | |
 | :-- | :-- |
 | ⚡ **Focus** | TinyML, Computer Vision, Real-Time Operating Systems, Vulnerability Research |
-| 🛠️ **Current Mission** | Optimizing Transformer models for ARM Cortex-M microcontrollers |
-| 🔭 **Latest Project** | [Gesture Recognition Firmware](https://github.com/shonbabu/link-to-repo) |
+| 🛠️ **Current Mission** | Playing with Agentic AI |
+| 🔭 **Latest Project** | [Agentic AI ](https://github.com/shonbabu/link-to-repo) |
 | 🛡️ **Security** | Responsible disclosure across AI frameworks, infrastructure and open-source tooling |
 | 🌐 **Accounts** | Main: [@shonbabu](https://github.com/shonbabu) · Sub: [@sb24CK](https://github.com/sb24CK) |
 
